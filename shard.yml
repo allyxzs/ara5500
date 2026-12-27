@@ -1,0 +1,7 @@
+name: ara5500
+version: 1.0.0
+description: ARA 5500 Planner Urban Rivers water agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
